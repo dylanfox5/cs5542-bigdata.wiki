@@ -41,7 +41,7 @@ After conducting the model, we can check how efficient it was using 10 epochs. W
 
 ## Video
 
-Here is the link to my video explanation.
+[Here](https://youtu.be/P0nSYdlR_cs) is the link to my video explanation.
 
 ## Conclusion
 
