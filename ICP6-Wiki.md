@@ -1,4 +1,4 @@
-# ICP5 - Wiki
+# ICP6 - Wiki
 
 ## Objective
 
@@ -23,6 +23,8 @@ Finally, after making those four changes, we can test our new model out. As you 
 ![](https://github.com/dylanfox5/cs5542-bigdata/blob/main/ICP6_DylanFox/images/result.png)
 
 ## Video
+
+[Here](https://youtu.be/EsgtDL5TdU8) is a link to my video explanation.
 
 ## Conclusion
 
